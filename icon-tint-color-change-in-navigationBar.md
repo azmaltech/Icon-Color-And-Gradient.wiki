@@ -1,3 +1,4 @@
+
 let origImage = UIImage(named: "imageNameMustBePng")
 
 let tintedImage = origImage?.withRenderingMode(.alwaysTemplate)
