@@ -4,4 +4,5 @@ let myButton = UIButton(type: .system)
 // myButton.setImage(image, for: .normal)
 
 myButton.setImage(UIImage(named: "share_white_icon"), for: .normal)
+
 myButton.tintColor = UIColor.red
