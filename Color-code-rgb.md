@@ -3,7 +3,7 @@ EnglishForKid screen launcher backGround color =  btn.backgroundColor = UIColor.
 
      icecream cream = UIColor.rgb(241, green: 224, blue: 216)
       cream = UIColor.rgb(246, green: 244, blue: 227) 
-
+// Sky Blue = UIColor.rgb(135, green: 206, blue: 235)
 // lime = UIColor.rgb(192, green: 255, blue: 0)
            
 // pink  = UIColor.rgb(255, green: 1, blue:128)
