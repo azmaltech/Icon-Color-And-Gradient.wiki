@@ -1,4 +1,4 @@
-  private func addBackgroundGradient() {
+        private func addBackgroundGradient() {
         let collectionViewBackgroundView = UIView()
         let gradientLayer = CAGradientLayer()
         gradientLayer.frame.size = view.frame.size
@@ -8,4 +8,4 @@
         gradientLayer.colors = [UIColor.blue.cgColor, UIColor.green.cgColor]
         mainCollectionView.backgroundView = collectionViewBackgroundView
         mainCollectionView.backgroundView?.layer.addSublayer(gradientLayer)
-    }
+       }
